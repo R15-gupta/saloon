@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxe Unisex Salon</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">LUXE</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#shop">E-Shop</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Elevate Your Style.</h1>
+            <p>Premium unisex hair, skin, and wellness treatments tailored to you.</p>
+            <a href="#services" class="btn">Discover Services</a>
+        </div>
+        <div class="hero-image">
+            <img src="hero.png" alt="Luxe Salon Interior">
+            <div class="glass-card">
+                <i data-lucide="scissors"></i>
+                <p>Expert Stylists</p>
+                <small>For Men & Women</small>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="section-title">
+            <h2>About Us</h2>
+        </div>
+        <div class="about-grid">
+            <div class="about-text">
+                <h3>Welcome to Luxe</h3>
+                <p>We are a premium unisex salon dedicated to providing exceptional hair and beauty services for
+                    everyone. Our team of expert stylists and estheticians use only the highest quality products to
+                    ensure you leave feeling confident and refreshed. From cutting-edge haircuts to rejuvenating spa
+                    treatments, Luxe is your ultimate destination for self-care.</p>
+            </div>
+            <div class="about-image">
+                <img src="images sln/img.webp" alt="About Luxe Salon" onerror="this.style.display='none';">
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="section-title">
+            <h2>Our Services</h2>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <img src="service_hair.png" alt="Hair Styling">
+                <div class="service-content">
+                    <h3>Hair Styling</h3>
+                    <p>Precision cuts, coloring, and styling for all hair types - tailored for men and women.</p>
+                    <a href="#contact" class="btn btn-outline">Book Now</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <img src="service_spa.png" alt="Spa & Wellness">
+                <div class="service-content">
+                    <h3>Spa & Wellness</h3>
+                    <p>Relaxing massages, facials, and rejuvenative treatments customized for your skin.</p>
+                    <a href="#contact" class="btn btn-outline">Book Now</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <img src="service_nails.png" alt="Nail Care">
+                <div class="service-content">
+                    <h3>Nail Care</h3>
+                    <p>Luxury manicures, pedicures, and nail extensions with high-end polish and gel.</p>
+                    <a href="#contact" class="btn btn-outline">Book Now</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <img src="service_makeup.png" alt="Professional Makeup">
+                <div class="service-content">
+                    <h3>Professional Makeup</h3>
+                    <p>Flawless makeup sessions for events, bridal, or an everyday glamorous glow.</p>
+                    <a href="#contact" class="btn btn-outline">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="shop" class="shop">
+        <div class="section-title">
+            <h2>E-Shop</h2>
+        </div>
+        <div class="shop-grid">
+            <div class="product-card" data-title="Luxe Hair Serum" data-price="$45.00" data-img="product.png"
+                data-desc="A lightweight, intensive hair serum that instantly adds shine and eliminates frizz."
+                data-benefits="Repairs split ends, provides heat protection up to 450°F, and enhances natural shine without weighing hair down.">
+                <img src="product.png" alt="Luxury Serum">
+                <div class="product-info">
+                    <h4>Luxe Hair Serum</h4>
+                    <p>$45.00</p>
+                    <button class="btn btn-full">Add to Cart</button>
+                    <button class="btn btn-outline btn-full details-btn" style="margin-top: 10px;">View Details</button>
+                </div>
+            </div>
+            <div class="product-card" data-title="Nourishing Hair Mask" data-price="$35.00" data-img="cream.webp"
+                data-desc="A rich, creamy hair mask designed to deeply moisturize and restore lifeless strands."
+                data-benefits="Provides deep hydration, restores damaged hair cuticles, and dramatically improves hair elasticity and texture.">
+                <img src="cream.webp" alt="Nourishing Mask">
+                <div class="product-info">
+                    <h4>Nourishing Hair Mask</h4>
+                    <p>$35.00</p>
+                    <button class="btn btn-full">Add to Cart</button>
+                    <button class="btn btn-outline btn-full details-btn" style="margin-top: 10px;">View Details</button>
+                </div>
+            </div>
+            <div class="product-card" data-title="Signature Styling Clay" data-price="$28.00"
+                data-img="images sln/clay.webp"
+                data-desc="A premium styling clay offering a resilient, flexible hold with a natural matte finish."
+                data-benefits="Delivers a strong matte hold, creates all-day texture, and easily washes out with water.">
+                <img src="images sln/clay.webp" alt="Styling Clay">
+                <div class="product-info">
+                    <h4>Signature Styling Clay</h4>
+                    <p>$28.00</p>
+                    <button class="btn btn-full">Add to Cart</button>
+                    <button class="btn btn-outline btn-full details-btn" style="margin-top: 10px;">View Details</button>
+                </div>
+            </div>
+            <div class="product-card" data-title="Premium Beard Oil" data-price="$30.00" data-img="images sln/oil.webp"
+                data-desc="An essential blend of natural oils formulated to soften facial hair and soothe the skin underneath."
+                data-benefits="Softens rough facial hair, completely reduces beard itchiness, and promotes thicker, healthier growth.">
+                <img src="images sln/oil.webp" alt="Beard Oil">
+                <div class="product-info">
+                    <h4>Premium Beard Oil</h4>
+                    <p>$30.00</p>
+                    <button class="btn btn-full">Add to Cart</button>
+                    <button class="btn btn-outline btn-full details-btn" style="margin-top: 10px;">View Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="section-title">
+            <h2>Get In Touch</h2>
+        </div>
+        <div class="contact-container">
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Message or Booking Details" rows="5" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+            <div class="contact-info">
+                <h3>Visit Us</h3>
+                <p>123 Fashion Blvd, Style City, NY 10001</p>
+                <p>Phone: +1 (555) 123-4567</p>
+                <p>Email: hello@luxesalon.com</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Luxe Unisex Salon. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Product Details Modal -->
+    <div id="productModal" class="modal-overlay hidden">
+        <div class="modal-panel">
+            <button class="close-modal"><i data-lucide="x"></i></button>
+            <div class="modal-content">
+                <img id="modalImg" src="" alt="Product Image">
+                <div class="modal-info">
+                    <h3 id="modalTitle">Product Title</h3>
+                    <p id="modalPrice" class="price">$0.00</p>
+                    <div class="modal-desc">
+                        <h4>Description</h4>
+                        <p id="modalDescText">Detailed description goes here.</p>
+                    </div>
+                    <div class="modal-desc">
+                        <h4>Key Benefits</h4>
+                        <p id="modalBenefitsText">Benefits go here.</p>
+                    </div>
+                    <button class="btn btn-full" onclick="alert('Added to cart!')">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>
